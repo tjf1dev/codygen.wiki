@@ -4,11 +4,11 @@
 All of the default commands for the bot.
 ### help
 > Displays information about commands.
-> #### Usage
+> <br>**Usage**<br>
 > /help
 ### ping
 > Shows bot latency and server information.
-> #### Usage
+> <br>**Usage**<br>
 > /ping
 
 ## Settings
@@ -17,11 +17,11 @@ Manage the bot instance in your guild.
 > Some of these commands are explained better in the [Config](https://github.com/tjf1dev/codygen/wiki/Config) section of the wiki
 ### config
 > Changes the values for guild configuration.
-> #### Usage
+> <br>**Usage**<br>
 > /settings config <key> <value>
 ### viewconfig
 > Reads the values for guild configuration.
-> #### Usage
+> <br>**Usage**<br>
 > /settings viewconfig
 
 ## Fun
@@ -29,43 +29,43 @@ Commands to have fun :3
 These commands arent supposed to make sense, dont worry if you dont understand them ;)
 ### cute
 > cute command
-> #### Usage
+> <br>**Usage**<br>
 > /fun cute
 ### ship
 > ship two people
-> #### Usage
+> <br>**Usage**<br>
 > /fun ship <user1> [user2]
 ### guessrank
 > check your rank in /fun guess
-> #### Usage
+> <br>**Usage**<br>
 > /fun guessrank
 ### randomword
 > get a random word from the english dictionary
-> #### Usage
+> <br>**Usage**<br>
 > /fun randomword
 ### guess
 > guess a user by their profile picture!
-> #### Usage
+> <br>**Usage**<br>
 > /fun guess
 ### guesstop
 > see the top players in /fun guess!
-> #### Usage
+> <br>**Usage**<br>
 > /fun guesstop
 ### wokemeter
 > see how woke someone is!
-> #### Usage
+> <br>**Usage**<br>
 > /fun wokemeter [user]
 ### awawawawa
 > awawawa
-> #### Usage
+> <br>**Usage**<br>
 > /fun awawawa
 ### wokegame
 > check how woke a game is!
-> #### Usage
+> <br>**Usage**<br>
 > /fun wokegame <game>
 ## Moderation
 Commands to help you manage your community.
 ### viewbanned
 > View all banned members in the guild.
-> #### Usage
+> <br>**Usage**<br>
 > /moderation viewbanned
