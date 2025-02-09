@@ -31,18 +31,38 @@ These commands arent supposed to make sense, dont worry if you dont understand t
 > cute command
 > #### Usage
 > /fun cute
-### cute
-> cute command
+### ship
+> ship two people
 > #### Usage
-> /fun cute
-### cute
-> cute command
+> /fun ship <user1> [user2]
+### guessrank
+> check your rank in /fun guess
 > #### Usage
-> /fun cute
-### cute
-> cute command
+> /fun guessrank
+### randomword
+> get a random word from the english dictionary
 > #### Usage
-> /fun cute
+> /fun randomword
+### guess
+> guess a user by their profile picture!
+> #### Usage
+> /fun guess
+### guesstop
+> see the top players in /fun guess!
+> #### Usage
+> /fun guesstop
+### wokemeter
+> see how woke someone is!
+> #### Usage
+> /fun wokemeter [user]
+### awawawawa
+> awawawa
+> #### Usage
+> /fun awawawa
+### wokegame
+> check how woke a game is!
+> #### Usage
+> /fun wokegame <game>
 ## Moderation
 Commands to help you manage your community.
 ### viewbanned
