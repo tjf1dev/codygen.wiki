@@ -6,3 +6,5 @@ a small multipurpose bot
 [@theridev](https://github.com/theridev) - lead developer
 
 codygen is made using [discord.py](https://github.com/Rapptz/discord.py) and fully open-source! feel free to host your own instance of codygen (with credit) 
+
+### written by tjf1
