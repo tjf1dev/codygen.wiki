@@ -1,7 +1,7 @@
 # Codygen
 a small multipurpose bot
 
-### made by
+### Contributors
 [@tjf1dev](https://github.com/tjf1dev) - lead developer<br>
 [@theridev](https://github.com/theridev) - lead developer
 
