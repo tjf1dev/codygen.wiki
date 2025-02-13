@@ -14,12 +14,3 @@ views the current configuration for your guild.
 returns the default config for all guilds.
 <br>**usage**<br>
 > `settings defaultconfig`
-
-### `woke_min`
-> Minimum value for /fun wokemeter.
-### `woke_max`
-> Maximum value for /fun wokemeter.
-### `prefix`
-> Prefix for the bot.
-### `prefix_enabled`
-> Toggles if the bot reacts to the prefix.
