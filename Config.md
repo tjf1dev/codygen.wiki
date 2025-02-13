@@ -4,24 +4,16 @@ to change the default behavior of the bot you can modify its **config**.
 ## Commands
 ### `/settings config`
 edits the configuration for your guild.
-#### usage
+<br>**usage**<br>
 > `settings config <key> <value>`
 ### `/settings viewconfig`
 views the current configuration for your guild.
-#### usage
+<br>**usage**<br>
 > `setting viewconfig`
-
-## Default config
-```json
-{
-  "woke_min": "0",
-  "woke_max": "100",
-  "prefix": {
-     "prefix": ">",
-     "prefix_enabled": true
-  }
-}
-```
+### `/settings defaultconfig`
+returns the default config for all guilds.
+<br>**usage**<br>
+> `settings defaultconfig`
 
 ### `woke_min`
 > Minimum value for /fun wokemeter.
