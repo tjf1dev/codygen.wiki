@@ -1,3 +1,6 @@
+> [!CAUTION]
+> The wiki is not maintained for now. Commands may be outdated.
+
 # Codygen
 a small multipurpose bot
 
