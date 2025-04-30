@@ -1,1 +1,1 @@
-more info soon
+self-hosting info is described in codygen's [README](https://github.com/tjf1dev/codygen#self-hosting)
